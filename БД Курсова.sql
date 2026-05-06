@@ -1,0 +1,1 @@
+SELECT * FROM bus_booking_system.bookings;
